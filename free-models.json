@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "answer": ["baidu/ernie-5.5-flash-preview:free", "nvidia/nemotron-3.5-super-vl:free", "openrouter/free"],
+  "condense": ["nvidia/nemotron-3.5-super-vl:free", "baidu/ernie-5.5-flash-preview:free", "openrouter/free"]
+}
